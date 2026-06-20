@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <h2 class="logo">My Portfolio</h2>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button id="darkModeBtn">Dark Mode</button>
+    <div class="menu-icon" id="menuIcon">&#9776;</div>
+  </nav>
+
+  <!-- HOME / HERO SECTION -->
+  <section id="home" class="hero">
+    <h1>Hi, I'm Dev Kumar</h1>
+    <p>A first year student learning web development.</p>
+    <a href="#projects" class="btn">See My Projects</a>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section id="about" class="section">
+    <h2>About Me</h2>
+    <p>
+      I am a first year student learning HTML, CSS and JavaScript. I like building small
+      websites and apps to practice what I learn in class. This portfolio is one of my
+      class projects and it shows my skills and the projects I am working on.
+    </p>
+  </section>
+
+  <!-- SKILLS SECTION -->
+  <section id="skills" class="section">
+    <h2>My Skills</h2>
+    <div id="skillsContainer" class="skills-box">
+      <!-- skills will be added here using JavaScript -->
+    </div>
+  </section>
+
+  <!-- PROJECTS SECTION -->
+  <section id="projects" class="section">
+    <h2>My Projects</h2>
+    <div id="projectsContainer" class="projects-box">
+      <!-- project cards will be added here using JavaScript -->
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact" class="section">
+    <h2>Contact Me</h2>
+    <form id="contactForm">
+      <label for="name">Name</label>
+      <input type="text" id="name" placeholder="Enter your name">
+      <span class="error" id="nameError"></span>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" placeholder="Enter your email">
+      <span class="error" id="emailError"></span>
+
+      <label for="message">Message</label>
+      <textarea id="message" rows="4" placeholder="Write your message"></textarea>
+      <span class="error" id="messageError"></span>
+
+      <button type="submit">Send Message</button>
+      <p class="success" id="successMsg"></p>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Alex Sharma. Made for my web development class.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
